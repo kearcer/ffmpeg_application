@@ -1,0 +1,52 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "调试：最简单转码示例",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/Debug/ffmpeg_starter.exe",
+      "args": [
+        "transcode",
+        "${input:inputMediaFile}",
+        "${input:outputMediaFile}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "CMake: Build Debug"
+    },
+    {
+      "name": "调试：API 转码流水线示例",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/Debug/ffmpeg_pipeline_demo.exe",
+      "args": [
+        "${input:inputMediaFile}",
+        "${input:apiOutputMediaFile}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "CMake: Build Debug"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "inputMediaFile",
+      "type": "promptString",
+      "description": "请输入输入媒体文件路径（相对工作区或绝对路径）",
+      "default": "media/input.mp4"
+    },
+    {
+      "id": "outputMediaFile",
+      "type": "promptString",
+      "description": "请输入输出媒体文件路径（相对工作区或绝对路径）",
+      "default": "media/output.mp4"
+    },
+    {
+      "id": "apiOutputMediaFile",
+      "type": "promptString",
+      "description": "请输入 API 流水线示例的输出文件路径（相对工作区或绝对路径）",
+      "default": "media/pipeline_output.mp4"
+    }
+  ]
+}
