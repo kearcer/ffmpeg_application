@@ -3,6 +3,7 @@
 #include <fcntl.h>
 #include <io.h>
 
+#include <cstdint>
 #include <filesystem>
 #include <iostream>
 #include <sstream>
@@ -11,14 +12,12 @@
 
 namespace {
 
-void EnableUnicodeConsole()
-{
+void EnableUnicodeConsole() {
     _setmode(_fileno(stdout), _O_U16TEXT);
     _setmode(_fileno(stderr), _O_U16TEXT);
 }
 
-std::wstring QuoteForWindowsCommandLine(const std::wstring& value)
-{
+std::wstring QuoteForWindowsCommandLine(const std::wstring &value) {
     if (value.empty()) {
         return L"\"\"";
     }
@@ -61,33 +60,27 @@ std::wstring QuoteForWindowsCommandLine(const std::wstring& value)
     return result;
 }
 
-std::filesystem::path FindFfmpegExecutable()
-{
+std::filesystem::path FindFFmpegExecutable() {
     const auto workspaceRoot = std::filesystem::current_path();
     const auto ffmpegPath = workspaceRoot / "third_party" / "ffmpeg" / "bin" / "ffmpeg.exe";
     if (!std::filesystem::exists(ffmpegPath)) {
-        throw std::runtime_error("Cannot find third_party/ffmpeg/bin/ffmpeg.exe. Make sure the working directory is the workspace root.");
+        throw std::runtime_error(
+            "Cannot find third_party/ffmpeg/bin/ffmpeg.exe. Make sure the working directory is the workspace root.");
     }
 
     return ffmpegPath;
 }
 
-std::wstring BuildTranscodeCommandLine(const std::filesystem::path& ffmpegExe,
-                                       const std::filesystem::path& inputFile,
-                                       const std::filesystem::path& outputFile)
-{
+std::wstring BuildTranscodeCommandLine(const std::filesystem::path &ffmpegExe, const std::filesystem::path &inputFile,
+                                       const std::filesystem::path &outputFile) {
     std::wstringstream command;
-    command << QuoteForWindowsCommandLine(ffmpegExe.wstring())
-            << L" -y"
-            << L" -i " << QuoteForWindowsCommandLine(inputFile.wstring())
-            << L" -c:v mpeg4 -q:v 5"
-            << L" -c:a aac -b:a 128k "
+    command << QuoteForWindowsCommandLine(ffmpegExe.wstring()) << L" -y" << L" -i "
+            << QuoteForWindowsCommandLine(inputFile.wstring()) << L" -c:v mpeg4 -q:v 5" << L" -c:a aac -b:a 128k "
             << QuoteForWindowsCommandLine(outputFile.wstring());
     return command.str();
 }
 
-int RunProcessAndWait(const std::wstring& commandLine)
-{
+int32_t RunProcessAndWait(const std::wstring &commandLine) {
     STARTUPINFOW startupInfo{};
     startupInfo.cb = sizeof(startupInfo);
 
@@ -95,17 +88,8 @@ int RunProcessAndWait(const std::wstring& commandLine)
     std::vector<wchar_t> mutableCommand(commandLine.begin(), commandLine.end());
     mutableCommand.push_back(L'\0');
 
-    const BOOL created = CreateProcessW(
-        nullptr,
-        mutableCommand.data(),
-        nullptr,
-        nullptr,
-        TRUE,
-        0,
-        nullptr,
-        nullptr,
-        &startupInfo,
-        &processInfo);
+    const BOOL created = CreateProcessW(nullptr, mutableCommand.data(), nullptr, nullptr, TRUE, 0, nullptr, nullptr,
+                                        &startupInfo, &processInfo);
 
     if (!created) {
         const DWORD errorCode = GetLastError();
@@ -119,23 +103,22 @@ int RunProcessAndWait(const std::wstring& commandLine)
 
     CloseHandle(processInfo.hThread);
     CloseHandle(processInfo.hProcess);
-    return static_cast<int>(exitCode);
+    return static_cast<int32_t>(exitCode);
 }
 
-void PrintUsage()
-{
-    std::wcout << L"FFmpeg Starter\n\n"
-               << L"用法:\n"
-               << L"  ffmpeg_starter transcode <输入文件> <输出文件>\n\n"
-               << L"示例:\n"
-               << L"  ffmpeg_starter transcode media\\input.mp4 media\\output.mp4\n\n"
-               << L"这个示例程序会调用工作区 third_party\\ffmpeg\\bin 目录下的 ffmpeg.exe，执行最简单的 MPEG-4 + AAC 转码。\n";
+void PrintUsage() {
+    std::wcout
+        << L"FFmpeg Starter\n\n"
+        << L"用法:\n"
+        << L"  ffmpeg_starter transcode <输入文件> <输出文件>\n\n"
+        << L"示例:\n"
+        << L"  ffmpeg_starter transcode media\\input.mp4 media\\output.mp4\n\n"
+        << L"这个示例程序会调用工作区 third_party\\ffmpeg\\bin 目录下的 ffmpeg.exe，执行最简单的 MPEG-4 + AAC 转码。\n";
 }
 
-}  // namespace
+} // namespace
 
-int wmain(int argc, wchar_t* argv[])
-{
+int wmain(int argc, wchar_t *argv[]) {
     EnableUnicodeConsole();
 
     try {
@@ -164,11 +147,11 @@ int wmain(int argc, wchar_t* argv[])
             return 1;
         }
 
-        const auto ffmpegExe = FindFfmpegExecutable();
+        const auto ffmpegExe = FindFFmpegExecutable();
         const auto commandLine = BuildTranscodeCommandLine(ffmpegExe, inputFile, outputFile);
 
         std::wcout << L"即将执行的命令:\n" << commandLine << L"\n\n";
-        const int exitCode = RunProcessAndWait(commandLine);
+        const int32_t exitCode = RunProcessAndWait(commandLine);
 
         if (exitCode != 0) {
             std::wcerr << L"转码失败，ffmpeg 退出码: " << exitCode << L"\n";
@@ -177,8 +160,7 @@ int wmain(int argc, wchar_t* argv[])
 
         std::wcout << L"转码完成，输出文件: " << outputFile.wstring() << L"\n";
         return 0;
-    }
-    catch (const std::exception& ex) {
+    } catch (const std::exception &ex) {
         std::cerr << "Fatal error: " << ex.what() << std::endl;
         return 1;
     }

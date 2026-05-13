@@ -6,8 +6,7 @@
 
 namespace ffmpeg_demo {
 
-void VideoTranscodePipeline::PrintUsage()
-{
+void VideoTranscodePipeline::PrintUsage() {
     std::cout << "FFmpeg Pipeline Demo\n\n"
               << "用法:\n"
               << "  ffmpeg_pipeline_demo <输入文件> <输出文件>\n\n"
@@ -21,8 +20,7 @@ void VideoTranscodePipeline::PrintUsage()
               << "  5) 封装输入/输出\n";
 }
 
-void VideoTranscodePipeline::Run(const std::filesystem::path& inputPath, const std::filesystem::path& outputPath)
-{
+void VideoTranscodePipeline::Run(const std::filesystem::path &inputPath, const std::filesystem::path &outputPath) {
     if (!std::filesystem::exists(inputPath)) {
         throw std::runtime_error("Input file does not exist.");
     }
@@ -31,70 +29,67 @@ void VideoTranscodePipeline::Run(const std::filesystem::path& inputPath, const s
         std::filesystem::create_directories(outputPath.parent_path());
     }
 
-    logger_.LogSection("OPEN INPUT / DEMUX SETUP");
-    demuxer_ = std::make_unique<Demuxer>(inputPath, logger_);
-    demuxer_->Open();
+    mLogger.LogSection("OPEN INPUT / DEMUX SETUP");
+    mDemuxerPtr = std::make_unique<Demuxer>(inputPath, mLogger);
+    mDemuxerPtr->Open();
 
-    decoder_ = std::make_unique<Decoder>(*demuxer_, logger_);
-    decoder_->Open();
+    mDecoderPtr = std::make_unique<Decoder>(*mDemuxerPtr, mLogger);
+    mDecoderPtr->Open();
 
-    logger_.LogSection("ENCODER / MUXER SETUP");
-    decoder_->LogInputSummary();
+    mLogger.LogSection("ENCODER / MUXER SETUP");
+    mDecoderPtr->LogInputSummary();
 
-    encoder_ = std::make_unique<Encoder>(*demuxer_, *decoder_, logger_);
-    encoder_->Open();
-    encoder_->LogOutputSummary();
+    mEncoderPtr = std::make_unique<Encoder>(*mDemuxerPtr, *mDecoderPtr, mLogger);
+    mEncoderPtr->Open();
+    mEncoderPtr->LogOutputSummary();
 
-    muxer_ = std::make_unique<Muxer>(outputPath, *encoder_, logger_);
-    muxer_->Open();
+    mMuxerPtr = std::make_unique<Muxer>(outputPath, *mEncoderPtr, mLogger);
+    mMuxerPtr->Open();
 
-    logger_.LogSection("ALLOCATE WORK BUFFERS");
-    preprocessor_ = std::make_unique<FramePreprocessor>(*demuxer_, *decoder_, *encoder_, logger_);
-    preprocessor_->Open();
+    mLogger.LogSection("ALLOCATE WORK BUFFERS");
+    mPreprocessorPtr = std::make_unique<FramePreprocessor>(*mDemuxerPtr, *mDecoderPtr, *mEncoderPtr, mLogger);
+    mPreprocessorPtr->Open();
 
-    logger_.LogSection("TRANSCODE LOOP");
+    mLogger.LogSection("TRANSCODE LOOP");
     ProcessPackets();
 
-    logger_.LogSection("FLUSH DECODER");
-    decoder_->Flush();
+    mLogger.LogSection("FLUSH DECODER");
+    mDecoderPtr->Flush();
     DrainDecodedFrames();
 
-    logger_.LogSection("FLUSH ENCODER");
-    encoder_->Flush();
+    mLogger.LogSection("FLUSH ENCODER");
+    mEncoderPtr->Flush();
     DrainEncodedPackets("encoder flush");
 
-    logger_.LogSection("WRITE TRAILER");
-    muxer_->WriteTrailer();
-    logger_.LogMessage("MUX", "OUT", "trailer written. Finished file: " + muxer_->OutputPathUtf8());
+    mLogger.LogSection("WRITE TRAILER");
+    mMuxerPtr->WriteTrailer();
+    mLogger.LogMessage("MUX", "OUT", "trailer written. Finished file: " + mMuxerPtr->GetOutputPathUTF8());
 }
 
-void VideoTranscodePipeline::ProcessPackets()
-{
-    while (demuxer_->ReadNextVideoPacket()) {
-        decoder_->SendPacket(demuxer_->CurrentPacket());
-        demuxer_->ReleaseCurrentPacket();
+void VideoTranscodePipeline::ProcessPackets() {
+    while (mDemuxerPtr->ReadNextVideoPacket()) {
+        mDecoderPtr->SendPacket(mDemuxerPtr->GetCurrentPacket());
+        mDemuxerPtr->ReleaseCurrentPacket();
         DrainDecodedFrames();
     }
 
-    logger_.LogMessage("DEMUX", "OUT", "end of input container reached.");
+    mLogger.LogMessage("DEMUX", "OUT", "end of input container reached.");
 }
 
-void VideoTranscodePipeline::DrainDecodedFrames()
-{
-    while (decoder_->ReceiveFrame()) {
-        preprocessor_->Transform(decoder_->CurrentFrame());
-        encoder_->SendFrame(preprocessor_->CurrentFrame());
+void VideoTranscodePipeline::DrainDecodedFrames() {
+    while (mDecoderPtr->ReceiveFrame()) {
+        mPreprocessorPtr->Transform(mDecoderPtr->GetCurrentFrame());
+        mEncoderPtr->SendFrame(mPreprocessorPtr->GetCurrentFrame());
         DrainEncodedPackets("a preprocessed frame reached the encoder");
-        decoder_->ReleaseCurrentFrame();
+        mDecoderPtr->ReleaseCurrentFrame();
     }
 }
 
-void VideoTranscodePipeline::DrainEncodedPackets(const std::string_view reason)
-{
-    while (encoder_->ReceivePacket()) {
-        muxer_->WritePacket(encoder_->CurrentPacket(), reason);
-        encoder_->ReleaseCurrentPacket();
+void VideoTranscodePipeline::DrainEncodedPackets(const std::string_view reason) {
+    while (mEncoderPtr->ReceivePacket()) {
+        mMuxerPtr->WritePacket(mEncoderPtr->GetCurrentPacket(), reason);
+        mEncoderPtr->ReleaseCurrentPacket();
     }
 }
 
-}  // namespace ffmpeg_demo
+} // namespace ffmpeg_demo

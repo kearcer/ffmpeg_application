@@ -12,31 +12,31 @@ namespace ffmpeg_demo {
 // 负责从输入容器中读取视频压缩包，清晰展示解封装阶段的输入和输出。
 class Demuxer {
 public:
-    Demuxer(std::filesystem::path inputPath, const PipelineLogger& logger);
+    Demuxer(std::filesystem::path inputPath, const PipelineLogger &logger);
 
     void Open();
     bool ReadNextVideoPacket();
     void ReleaseCurrentPacket();
 
-    const AVPacket& CurrentPacket() const;
-    const AVFormatContext& FormatContext() const;
-    const AVStream& VideoStream() const;
-    const AVCodecParameters& VideoCodecParameters() const;
-    AVRational VideoTimeBase() const;
+    const AVPacket &GetCurrentPacket() const;
+    const AVFormatContext &GetFormatContext() const;
+    const AVStream &GetVideoStream() const;
+    const AVCodecParameters &GetVideoCodecParameters() const;
+    AVRational GetVideoTimeBase() const;
     AVRational GuessFrameRate() const;
-    int VideoStreamIndex() const;
-    const std::string& InputPathUtf8() const;
+    int32_t GetVideoStreamIndex() const;
+    const std::string &GetInputPathUTF8() const;
 
 private:
-    std::filesystem::path inputPath_{};
-    std::string inputPathUtf8_{};
-    const PipelineLogger& logger_;
-    InputFormatContextPtr formatContext_{};
-    AVPacketPtr currentPacket_{};
-    int videoStreamIndex_{-1};
-    bool announcedNonVideoSkip_{false};
+    std::filesystem::path mInputPath{};
+    std::string mInputPathUTF8{};
+    const PipelineLogger &mLogger;
+    InputFormatContextPtr mFormatContextPtr{};
+    AVPacketPtr mCurrentPacketPtr{};
+    int32_t mVideoStreamIndex{-1};
+    bool mHasLoggedNonVideoSkip{false};
 };
 
-}  // namespace ffmpeg_demo
+} // namespace ffmpeg_demo
 
-#endif  // _PIPELINE_DEMUXER_H_
+#endif // _PIPELINE_DEMUXER_H_

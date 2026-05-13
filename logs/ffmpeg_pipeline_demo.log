@@ -1,0 +1,696 @@
+
+========== OPEN INPUT / DEMUX SETUP ==========
+[DEMUX IN] source container file: media/input.mp4
+
+========== ENCODER / MUXER SETUP ==========
+[DECODE IN] elementary video stream codec=mpeg4 size=320x240 pix_fmt=yuv420p time_base=1/12800
+[ENCODE OUT] target elementary stream codec=mpeg4 size=320x240 pix_fmt=yuv420p time_base=1/25
+[MUX OUT] target container file: media/pipeline_output.mp4
+
+========== ALLOCATE WORK BUFFERS ==========
+
+========== TRANSCODE LOOP ==========
+[DEMUX OUT] non-video streams exist and will be skipped in this learning demo.
+[DEMUX OUT] packet stream=0 pts=0 (0.000s) dts=0 (0.000s) duration=512 (0.040s) size=8160 flags=1
+[DECODE IN] packet stream=0 pts=0 (0.000s) dts=0 (0.000s) duration=512 (0.040s) size=8160 flags=1
+[DECODE OUT] frame pts=0 (0.000s) best_effort_pts=0 (0.000s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=0 (0.000s) best_effort_pts=0 (0.000s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=0 (0.000s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=0 (0.000s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=0 (0.000s) dts=0 (0.000s) duration=0 (0.000s) size=7747 flags=1
+[MUX IN] packet stream=0 pts=0 (0.000s) dts=0 (0.000s) duration=0 (0.000s) size=7747 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=512 (0.040s) dts=512 (0.040s) duration=512 (0.040s) size=356 flags=0
+[DECODE IN] packet stream=0 pts=512 (0.040s) dts=512 (0.040s) duration=512 (0.040s) size=356 flags=0
+[DECODE OUT] frame pts=512 (0.040s) best_effort_pts=512 (0.040s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=512 (0.040s) best_effort_pts=512 (0.040s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=1 (0.040s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=1 (0.040s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=1 (0.040s) dts=1 (0.040s) duration=0 (0.000s) size=508 flags=0
+[MUX IN] packet stream=0 pts=512 (0.040s) dts=512 (0.040s) duration=0 (0.000s) size=508 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=1024 (0.080s) dts=1024 (0.080s) duration=512 (0.040s) size=414 flags=0
+[DECODE IN] packet stream=0 pts=1024 (0.080s) dts=1024 (0.080s) duration=512 (0.040s) size=414 flags=0
+[DECODE OUT] frame pts=1024 (0.080s) best_effort_pts=1024 (0.080s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=1024 (0.080s) best_effort_pts=1024 (0.080s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=2 (0.080s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=2 (0.080s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=2 (0.080s) dts=2 (0.080s) duration=0 (0.000s) size=614 flags=0
+[MUX IN] packet stream=0 pts=1024 (0.080s) dts=1024 (0.080s) duration=0 (0.000s) size=614 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=1536 (0.120s) dts=1536 (0.120s) duration=512 (0.040s) size=431 flags=0
+[DECODE IN] packet stream=0 pts=1536 (0.120s) dts=1536 (0.120s) duration=512 (0.040s) size=431 flags=0
+[DECODE OUT] frame pts=1536 (0.120s) best_effort_pts=1536 (0.120s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=1536 (0.120s) best_effort_pts=1536 (0.120s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=3 (0.120s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=3 (0.120s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=3 (0.120s) dts=3 (0.120s) duration=0 (0.000s) size=669 flags=0
+[MUX IN] packet stream=0 pts=1536 (0.120s) dts=1536 (0.120s) duration=0 (0.000s) size=669 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=2048 (0.160s) dts=2048 (0.160s) duration=512 (0.040s) size=443 flags=0
+[DECODE IN] packet stream=0 pts=2048 (0.160s) dts=2048 (0.160s) duration=512 (0.040s) size=443 flags=0
+[DECODE OUT] frame pts=2048 (0.160s) best_effort_pts=2048 (0.160s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=2048 (0.160s) best_effort_pts=2048 (0.160s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=4 (0.160s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=4 (0.160s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=4 (0.160s) dts=4 (0.160s) duration=0 (0.000s) size=703 flags=0
+[MUX IN] packet stream=0 pts=2048 (0.160s) dts=2048 (0.160s) duration=0 (0.000s) size=703 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=2560 (0.200s) dts=2560 (0.200s) duration=512 (0.040s) size=414 flags=0
+[DECODE IN] packet stream=0 pts=2560 (0.200s) dts=2560 (0.200s) duration=512 (0.040s) size=414 flags=0
+[DECODE OUT] frame pts=2560 (0.200s) best_effort_pts=2560 (0.200s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=2560 (0.200s) best_effort_pts=2560 (0.200s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=5 (0.200s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=5 (0.200s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=5 (0.200s) dts=5 (0.200s) duration=0 (0.000s) size=642 flags=0
+[MUX IN] packet stream=0 pts=2560 (0.200s) dts=2560 (0.200s) duration=0 (0.000s) size=642 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=3072 (0.240s) dts=3072 (0.240s) duration=512 (0.040s) size=427 flags=0
+[DECODE IN] packet stream=0 pts=3072 (0.240s) dts=3072 (0.240s) duration=512 (0.040s) size=427 flags=0
+[DECODE OUT] frame pts=3072 (0.240s) best_effort_pts=3072 (0.240s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=3072 (0.240s) best_effort_pts=3072 (0.240s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=6 (0.240s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=6 (0.240s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=6 (0.240s) dts=6 (0.240s) duration=0 (0.000s) size=679 flags=0
+[MUX IN] packet stream=0 pts=3072 (0.240s) dts=3072 (0.240s) duration=0 (0.000s) size=679 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=3584 (0.280s) dts=3584 (0.280s) duration=512 (0.040s) size=462 flags=0
+[DECODE IN] packet stream=0 pts=3584 (0.280s) dts=3584 (0.280s) duration=512 (0.040s) size=462 flags=0
+[DECODE OUT] frame pts=3584 (0.280s) best_effort_pts=3584 (0.280s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=3584 (0.280s) best_effort_pts=3584 (0.280s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=7 (0.280s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=7 (0.280s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=7 (0.280s) dts=7 (0.280s) duration=0 (0.000s) size=718 flags=0
+[MUX IN] packet stream=0 pts=3584 (0.280s) dts=3584 (0.280s) duration=0 (0.000s) size=718 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=4096 (0.320s) dts=4096 (0.320s) duration=512 (0.040s) size=433 flags=0
+[DECODE IN] packet stream=0 pts=4096 (0.320s) dts=4096 (0.320s) duration=512 (0.040s) size=433 flags=0
+[DECODE OUT] frame pts=4096 (0.320s) best_effort_pts=4096 (0.320s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=4096 (0.320s) best_effort_pts=4096 (0.320s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=8 (0.320s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=8 (0.320s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=8 (0.320s) dts=8 (0.320s) duration=0 (0.000s) size=653 flags=0
+[MUX IN] packet stream=0 pts=4096 (0.320s) dts=4096 (0.320s) duration=0 (0.000s) size=653 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=4608 (0.360s) dts=4608 (0.360s) duration=512 (0.040s) size=419 flags=0
+[DECODE IN] packet stream=0 pts=4608 (0.360s) dts=4608 (0.360s) duration=512 (0.040s) size=419 flags=0
+[DECODE OUT] frame pts=4608 (0.360s) best_effort_pts=4608 (0.360s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=4608 (0.360s) best_effort_pts=4608 (0.360s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=9 (0.360s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=9 (0.360s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=9 (0.360s) dts=9 (0.360s) duration=0 (0.000s) size=644 flags=0
+[MUX IN] packet stream=0 pts=4608 (0.360s) dts=4608 (0.360s) duration=0 (0.000s) size=644 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=5120 (0.400s) dts=5120 (0.400s) duration=512 (0.040s) size=442 flags=0
+[DECODE IN] packet stream=0 pts=5120 (0.400s) dts=5120 (0.400s) duration=512 (0.040s) size=442 flags=0
+[DECODE OUT] frame pts=5120 (0.400s) best_effort_pts=5120 (0.400s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=5120 (0.400s) best_effort_pts=5120 (0.400s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=10 (0.400s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=10 (0.400s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=10 (0.400s) dts=10 (0.400s) duration=0 (0.000s) size=700 flags=0
+[MUX IN] packet stream=0 pts=5120 (0.400s) dts=5120 (0.400s) duration=0 (0.000s) size=700 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=5632 (0.440s) dts=5632 (0.440s) duration=512 (0.040s) size=445 flags=0
+[DECODE IN] packet stream=0 pts=5632 (0.440s) dts=5632 (0.440s) duration=512 (0.040s) size=445 flags=0
+[DECODE OUT] frame pts=5632 (0.440s) best_effort_pts=5632 (0.440s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=5632 (0.440s) best_effort_pts=5632 (0.440s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=11 (0.440s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=11 (0.440s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=11 (0.440s) dts=11 (0.440s) duration=0 (0.000s) size=706 flags=0
+[MUX IN] packet stream=0 pts=5632 (0.440s) dts=5632 (0.440s) duration=0 (0.000s) size=706 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=6144 (0.480s) dts=6144 (0.480s) duration=512 (0.040s) size=8135 flags=1
+[DECODE IN] packet stream=0 pts=6144 (0.480s) dts=6144 (0.480s) duration=512 (0.040s) size=8135 flags=1
+[DECODE OUT] frame pts=6144 (0.480s) best_effort_pts=6144 (0.480s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=6144 (0.480s) best_effort_pts=6144 (0.480s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=12 (0.480s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=12 (0.480s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=12 (0.480s) dts=12 (0.480s) duration=0 (0.000s) size=11077 flags=1
+[MUX IN] packet stream=0 pts=6144 (0.480s) dts=6144 (0.480s) duration=0 (0.000s) size=11077 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=6656 (0.520s) dts=6656 (0.520s) duration=512 (0.040s) size=329 flags=0
+[DECODE IN] packet stream=0 pts=6656 (0.520s) dts=6656 (0.520s) duration=512 (0.040s) size=329 flags=0
+[DECODE OUT] frame pts=6656 (0.520s) best_effort_pts=6656 (0.520s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=6656 (0.520s) best_effort_pts=6656 (0.520s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=13 (0.520s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=13 (0.520s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=13 (0.520s) dts=13 (0.520s) duration=0 (0.000s) size=485 flags=0
+[MUX IN] packet stream=0 pts=6656 (0.520s) dts=6656 (0.520s) duration=0 (0.000s) size=485 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=7168 (0.560s) dts=7168 (0.560s) duration=512 (0.040s) size=395 flags=0
+[DECODE IN] packet stream=0 pts=7168 (0.560s) dts=7168 (0.560s) duration=512 (0.040s) size=395 flags=0
+[DECODE OUT] frame pts=7168 (0.560s) best_effort_pts=7168 (0.560s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=7168 (0.560s) best_effort_pts=7168 (0.560s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=14 (0.560s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=14 (0.560s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=14 (0.560s) dts=14 (0.560s) duration=0 (0.000s) size=545 flags=0
+[MUX IN] packet stream=0 pts=7168 (0.560s) dts=7168 (0.560s) duration=0 (0.000s) size=545 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=7680 (0.600s) dts=7680 (0.600s) duration=512 (0.040s) size=358 flags=0
+[DECODE IN] packet stream=0 pts=7680 (0.600s) dts=7680 (0.600s) duration=512 (0.040s) size=358 flags=0
+[DECODE OUT] frame pts=7680 (0.600s) best_effort_pts=7680 (0.600s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=7680 (0.600s) best_effort_pts=7680 (0.600s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=15 (0.600s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=15 (0.600s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=15 (0.600s) dts=15 (0.600s) duration=0 (0.000s) size=589 flags=0
+[MUX IN] packet stream=0 pts=7680 (0.600s) dts=7680 (0.600s) duration=0 (0.000s) size=589 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=8192 (0.640s) dts=8192 (0.640s) duration=512 (0.040s) size=424 flags=0
+[DECODE IN] packet stream=0 pts=8192 (0.640s) dts=8192 (0.640s) duration=512 (0.040s) size=424 flags=0
+[DECODE OUT] frame pts=8192 (0.640s) best_effort_pts=8192 (0.640s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=8192 (0.640s) best_effort_pts=8192 (0.640s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=16 (0.640s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=16 (0.640s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=16 (0.640s) dts=16 (0.640s) duration=0 (0.000s) size=643 flags=0
+[MUX IN] packet stream=0 pts=8192 (0.640s) dts=8192 (0.640s) duration=0 (0.000s) size=643 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=8704 (0.680s) dts=8704 (0.680s) duration=512 (0.040s) size=418 flags=0
+[DECODE IN] packet stream=0 pts=8704 (0.680s) dts=8704 (0.680s) duration=512 (0.040s) size=418 flags=0
+[DECODE OUT] frame pts=8704 (0.680s) best_effort_pts=8704 (0.680s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=8704 (0.680s) best_effort_pts=8704 (0.680s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=17 (0.680s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=17 (0.680s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=17 (0.680s) dts=17 (0.680s) duration=0 (0.000s) size=676 flags=0
+[MUX IN] packet stream=0 pts=8704 (0.680s) dts=8704 (0.680s) duration=0 (0.000s) size=676 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=9216 (0.720s) dts=9216 (0.720s) duration=512 (0.040s) size=415 flags=0
+[DECODE IN] packet stream=0 pts=9216 (0.720s) dts=9216 (0.720s) duration=512 (0.040s) size=415 flags=0
+[DECODE OUT] frame pts=9216 (0.720s) best_effort_pts=9216 (0.720s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=9216 (0.720s) best_effort_pts=9216 (0.720s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=18 (0.720s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=18 (0.720s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=18 (0.720s) dts=18 (0.720s) duration=0 (0.000s) size=660 flags=0
+[MUX IN] packet stream=0 pts=9216 (0.720s) dts=9216 (0.720s) duration=0 (0.000s) size=660 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=9728 (0.760s) dts=9728 (0.760s) duration=512 (0.040s) size=347 flags=0
+[DECODE IN] packet stream=0 pts=9728 (0.760s) dts=9728 (0.760s) duration=512 (0.040s) size=347 flags=0
+[DECODE OUT] frame pts=9728 (0.760s) best_effort_pts=9728 (0.760s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=9728 (0.760s) best_effort_pts=9728 (0.760s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=19 (0.760s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=19 (0.760s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=19 (0.760s) dts=19 (0.760s) duration=0 (0.000s) size=553 flags=0
+[MUX IN] packet stream=0 pts=9728 (0.760s) dts=9728 (0.760s) duration=0 (0.000s) size=553 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=10240 (0.800s) dts=10240 (0.800s) duration=512 (0.040s) size=360 flags=0
+[DECODE IN] packet stream=0 pts=10240 (0.800s) dts=10240 (0.800s) duration=512 (0.040s) size=360 flags=0
+[DECODE OUT] frame pts=10240 (0.800s) best_effort_pts=10240 (0.800s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=10240 (0.800s) best_effort_pts=10240 (0.800s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=20 (0.800s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=20 (0.800s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=20 (0.800s) dts=20 (0.800s) duration=0 (0.000s) size=532 flags=0
+[MUX IN] packet stream=0 pts=10240 (0.800s) dts=10240 (0.800s) duration=0 (0.000s) size=532 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=10752 (0.840s) dts=10752 (0.840s) duration=512 (0.040s) size=355 flags=0
+[DECODE IN] packet stream=0 pts=10752 (0.840s) dts=10752 (0.840s) duration=512 (0.040s) size=355 flags=0
+[DECODE OUT] frame pts=10752 (0.840s) best_effort_pts=10752 (0.840s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=10752 (0.840s) best_effort_pts=10752 (0.840s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=21 (0.840s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=21 (0.840s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=21 (0.840s) dts=21 (0.840s) duration=0 (0.000s) size=572 flags=0
+[MUX IN] packet stream=0 pts=10752 (0.840s) dts=10752 (0.840s) duration=0 (0.000s) size=572 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=11264 (0.880s) dts=11264 (0.880s) duration=512 (0.040s) size=332 flags=0
+[DECODE IN] packet stream=0 pts=11264 (0.880s) dts=11264 (0.880s) duration=512 (0.040s) size=332 flags=0
+[DECODE OUT] frame pts=11264 (0.880s) best_effort_pts=11264 (0.880s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=11264 (0.880s) best_effort_pts=11264 (0.880s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=22 (0.880s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=22 (0.880s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=22 (0.880s) dts=22 (0.880s) duration=0 (0.000s) size=522 flags=0
+[MUX IN] packet stream=0 pts=11264 (0.880s) dts=11264 (0.880s) duration=0 (0.000s) size=522 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=11776 (0.920s) dts=11776 (0.920s) duration=512 (0.040s) size=353 flags=0
+[DECODE IN] packet stream=0 pts=11776 (0.920s) dts=11776 (0.920s) duration=512 (0.040s) size=353 flags=0
+[DECODE OUT] frame pts=11776 (0.920s) best_effort_pts=11776 (0.920s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=11776 (0.920s) best_effort_pts=11776 (0.920s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=23 (0.920s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=23 (0.920s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=23 (0.920s) dts=23 (0.920s) duration=0 (0.000s) size=556 flags=0
+[MUX IN] packet stream=0 pts=11776 (0.920s) dts=11776 (0.920s) duration=0 (0.000s) size=556 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=12288 (0.960s) dts=12288 (0.960s) duration=512 (0.040s) size=8092 flags=1
+[DECODE IN] packet stream=0 pts=12288 (0.960s) dts=12288 (0.960s) duration=512 (0.040s) size=8092 flags=1
+[DECODE OUT] frame pts=12288 (0.960s) best_effort_pts=12288 (0.960s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=12288 (0.960s) best_effort_pts=12288 (0.960s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=24 (0.960s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=24 (0.960s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=24 (0.960s) dts=24 (0.960s) duration=0 (0.000s) size=10995 flags=1
+[MUX IN] packet stream=0 pts=12288 (0.960s) dts=12288 (0.960s) duration=0 (0.000s) size=10995 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=12800 (1.000s) dts=12800 (1.000s) duration=512 (0.040s) size=553 flags=0
+[DECODE IN] packet stream=0 pts=12800 (1.000s) dts=12800 (1.000s) duration=512 (0.040s) size=553 flags=0
+[DECODE OUT] frame pts=12800 (1.000s) best_effort_pts=12800 (1.000s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=12800 (1.000s) best_effort_pts=12800 (1.000s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=25 (1.000s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=25 (1.000s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=25 (1.000s) dts=25 (1.000s) duration=0 (0.000s) size=816 flags=0
+[MUX IN] packet stream=0 pts=12800 (1.000s) dts=12800 (1.000s) duration=0 (0.000s) size=816 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=13312 (1.040s) dts=13312 (1.040s) duration=512 (0.040s) size=305 flags=0
+[DECODE IN] packet stream=0 pts=13312 (1.040s) dts=13312 (1.040s) duration=512 (0.040s) size=305 flags=0
+[DECODE OUT] frame pts=13312 (1.040s) best_effort_pts=13312 (1.040s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=13312 (1.040s) best_effort_pts=13312 (1.040s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=26 (1.040s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=26 (1.040s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=26 (1.040s) dts=26 (1.040s) duration=0 (0.000s) size=413 flags=0
+[MUX IN] packet stream=0 pts=13312 (1.040s) dts=13312 (1.040s) duration=0 (0.000s) size=413 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=13824 (1.080s) dts=13824 (1.080s) duration=512 (0.040s) size=320 flags=0
+[DECODE IN] packet stream=0 pts=13824 (1.080s) dts=13824 (1.080s) duration=512 (0.040s) size=320 flags=0
+[DECODE OUT] frame pts=13824 (1.080s) best_effort_pts=13824 (1.080s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=13824 (1.080s) best_effort_pts=13824 (1.080s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=27 (1.080s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=27 (1.080s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=27 (1.080s) dts=27 (1.080s) duration=0 (0.000s) size=497 flags=0
+[MUX IN] packet stream=0 pts=13824 (1.080s) dts=13824 (1.080s) duration=0 (0.000s) size=497 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=14336 (1.120s) dts=14336 (1.120s) duration=512 (0.040s) size=330 flags=0
+[DECODE IN] packet stream=0 pts=14336 (1.120s) dts=14336 (1.120s) duration=512 (0.040s) size=330 flags=0
+[DECODE OUT] frame pts=14336 (1.120s) best_effort_pts=14336 (1.120s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=14336 (1.120s) best_effort_pts=14336 (1.120s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=28 (1.120s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=28 (1.120s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=28 (1.120s) dts=28 (1.120s) duration=0 (0.000s) size=506 flags=0
+[MUX IN] packet stream=0 pts=14336 (1.120s) dts=14336 (1.120s) duration=0 (0.000s) size=506 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=14848 (1.160s) dts=14848 (1.160s) duration=512 (0.040s) size=346 flags=0
+[DECODE IN] packet stream=0 pts=14848 (1.160s) dts=14848 (1.160s) duration=512 (0.040s) size=346 flags=0
+[DECODE OUT] frame pts=14848 (1.160s) best_effort_pts=14848 (1.160s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=14848 (1.160s) best_effort_pts=14848 (1.160s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=29 (1.160s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=29 (1.160s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=29 (1.160s) dts=29 (1.160s) duration=0 (0.000s) size=530 flags=0
+[MUX IN] packet stream=0 pts=14848 (1.160s) dts=14848 (1.160s) duration=0 (0.000s) size=530 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=15360 (1.200s) dts=15360 (1.200s) duration=512 (0.040s) size=403 flags=0
+[DECODE IN] packet stream=0 pts=15360 (1.200s) dts=15360 (1.200s) duration=512 (0.040s) size=403 flags=0
+[DECODE OUT] frame pts=15360 (1.200s) best_effort_pts=15360 (1.200s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=15360 (1.200s) best_effort_pts=15360 (1.200s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=30 (1.200s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=30 (1.200s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=30 (1.200s) dts=30 (1.200s) duration=0 (0.000s) size=642 flags=0
+[MUX IN] packet stream=0 pts=15360 (1.200s) dts=15360 (1.200s) duration=0 (0.000s) size=642 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=15872 (1.240s) dts=15872 (1.240s) duration=512 (0.040s) size=406 flags=0
+[DECODE IN] packet stream=0 pts=15872 (1.240s) dts=15872 (1.240s) duration=512 (0.040s) size=406 flags=0
+[DECODE OUT] frame pts=15872 (1.240s) best_effort_pts=15872 (1.240s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=15872 (1.240s) best_effort_pts=15872 (1.240s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=31 (1.240s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=31 (1.240s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=31 (1.240s) dts=31 (1.240s) duration=0 (0.000s) size=657 flags=0
+[MUX IN] packet stream=0 pts=15872 (1.240s) dts=15872 (1.240s) duration=0 (0.000s) size=657 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=16384 (1.280s) dts=16384 (1.280s) duration=512 (0.040s) size=389 flags=0
+[DECODE IN] packet stream=0 pts=16384 (1.280s) dts=16384 (1.280s) duration=512 (0.040s) size=389 flags=0
+[DECODE OUT] frame pts=16384 (1.280s) best_effort_pts=16384 (1.280s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=16384 (1.280s) best_effort_pts=16384 (1.280s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=32 (1.280s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=32 (1.280s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=32 (1.280s) dts=32 (1.280s) duration=0 (0.000s) size=618 flags=0
+[MUX IN] packet stream=0 pts=16384 (1.280s) dts=16384 (1.280s) duration=0 (0.000s) size=618 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=16896 (1.320s) dts=16896 (1.320s) duration=512 (0.040s) size=403 flags=0
+[DECODE IN] packet stream=0 pts=16896 (1.320s) dts=16896 (1.320s) duration=512 (0.040s) size=403 flags=0
+[DECODE OUT] frame pts=16896 (1.320s) best_effort_pts=16896 (1.320s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=16896 (1.320s) best_effort_pts=16896 (1.320s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=33 (1.320s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=33 (1.320s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=33 (1.320s) dts=33 (1.320s) duration=0 (0.000s) size=655 flags=0
+[MUX IN] packet stream=0 pts=16896 (1.320s) dts=16896 (1.320s) duration=0 (0.000s) size=655 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=17408 (1.360s) dts=17408 (1.360s) duration=512 (0.040s) size=384 flags=0
+[DECODE IN] packet stream=0 pts=17408 (1.360s) dts=17408 (1.360s) duration=512 (0.040s) size=384 flags=0
+[DECODE OUT] frame pts=17408 (1.360s) best_effort_pts=17408 (1.360s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=17408 (1.360s) best_effort_pts=17408 (1.360s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=34 (1.360s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=34 (1.360s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=34 (1.360s) dts=34 (1.360s) duration=0 (0.000s) size=598 flags=0
+[MUX IN] packet stream=0 pts=17408 (1.360s) dts=17408 (1.360s) duration=0 (0.000s) size=598 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=17920 (1.400s) dts=17920 (1.400s) duration=512 (0.040s) size=398 flags=0
+[DECODE IN] packet stream=0 pts=17920 (1.400s) dts=17920 (1.400s) duration=512 (0.040s) size=398 flags=0
+[DECODE OUT] frame pts=17920 (1.400s) best_effort_pts=17920 (1.400s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=17920 (1.400s) best_effort_pts=17920 (1.400s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=35 (1.400s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=35 (1.400s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=35 (1.400s) dts=35 (1.400s) duration=0 (0.000s) size=626 flags=0
+[MUX IN] packet stream=0 pts=17920 (1.400s) dts=17920 (1.400s) duration=0 (0.000s) size=626 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=18432 (1.440s) dts=18432 (1.440s) duration=512 (0.040s) size=7494 flags=1
+[DECODE IN] packet stream=0 pts=18432 (1.440s) dts=18432 (1.440s) duration=512 (0.040s) size=7494 flags=1
+[DECODE OUT] frame pts=18432 (1.440s) best_effort_pts=18432 (1.440s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=18432 (1.440s) best_effort_pts=18432 (1.440s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=36 (1.440s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=36 (1.440s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=36 (1.440s) dts=36 (1.440s) duration=0 (0.000s) size=10240 flags=1
+[MUX IN] packet stream=0 pts=18432 (1.440s) dts=18432 (1.440s) duration=0 (0.000s) size=10240 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=18944 (1.480s) dts=18944 (1.480s) duration=512 (0.040s) size=294 flags=0
+[DECODE IN] packet stream=0 pts=18944 (1.480s) dts=18944 (1.480s) duration=512 (0.040s) size=294 flags=0
+[DECODE OUT] frame pts=18944 (1.480s) best_effort_pts=18944 (1.480s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=18944 (1.480s) best_effort_pts=18944 (1.480s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=37 (1.480s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=37 (1.480s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=37 (1.480s) dts=37 (1.480s) duration=0 (0.000s) size=386 flags=0
+[MUX IN] packet stream=0 pts=18944 (1.480s) dts=18944 (1.480s) duration=0 (0.000s) size=386 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=19456 (1.520s) dts=19456 (1.520s) duration=512 (0.040s) size=333 flags=0
+[DECODE IN] packet stream=0 pts=19456 (1.520s) dts=19456 (1.520s) duration=512 (0.040s) size=333 flags=0
+[DECODE OUT] frame pts=19456 (1.520s) best_effort_pts=19456 (1.520s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=19456 (1.520s) best_effort_pts=19456 (1.520s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=38 (1.520s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=38 (1.520s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=38 (1.520s) dts=38 (1.520s) duration=0 (0.000s) size=448 flags=0
+[MUX IN] packet stream=0 pts=19456 (1.520s) dts=19456 (1.520s) duration=0 (0.000s) size=448 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=19968 (1.560s) dts=19968 (1.560s) duration=512 (0.040s) size=375 flags=0
+[DECODE IN] packet stream=0 pts=19968 (1.560s) dts=19968 (1.560s) duration=512 (0.040s) size=375 flags=0
+[DECODE OUT] frame pts=19968 (1.560s) best_effort_pts=19968 (1.560s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=19968 (1.560s) best_effort_pts=19968 (1.560s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=39 (1.560s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=39 (1.560s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=39 (1.560s) dts=39 (1.560s) duration=0 (0.000s) size=646 flags=0
+[MUX IN] packet stream=0 pts=19968 (1.560s) dts=19968 (1.560s) duration=0 (0.000s) size=646 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=20480 (1.600s) dts=20480 (1.600s) duration=512 (0.040s) size=389 flags=0
+[DECODE IN] packet stream=0 pts=20480 (1.600s) dts=20480 (1.600s) duration=512 (0.040s) size=389 flags=0
+[DECODE OUT] frame pts=20480 (1.600s) best_effort_pts=20480 (1.600s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=20480 (1.600s) best_effort_pts=20480 (1.600s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=40 (1.600s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=40 (1.600s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=40 (1.600s) dts=40 (1.600s) duration=0 (0.000s) size=627 flags=0
+[MUX IN] packet stream=0 pts=20480 (1.600s) dts=20480 (1.600s) duration=0 (0.000s) size=627 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=20992 (1.640s) dts=20992 (1.640s) duration=512 (0.040s) size=371 flags=0
+[DECODE IN] packet stream=0 pts=20992 (1.640s) dts=20992 (1.640s) duration=512 (0.040s) size=371 flags=0
+[DECODE OUT] frame pts=20992 (1.640s) best_effort_pts=20992 (1.640s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=20992 (1.640s) best_effort_pts=20992 (1.640s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=41 (1.640s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=41 (1.640s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=41 (1.640s) dts=41 (1.640s) duration=0 (0.000s) size=618 flags=0
+[MUX IN] packet stream=0 pts=20992 (1.640s) dts=20992 (1.640s) duration=0 (0.000s) size=618 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=21504 (1.680s) dts=21504 (1.680s) duration=512 (0.040s) size=392 flags=0
+[DECODE IN] packet stream=0 pts=21504 (1.680s) dts=21504 (1.680s) duration=512 (0.040s) size=392 flags=0
+[DECODE OUT] frame pts=21504 (1.680s) best_effort_pts=21504 (1.680s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=21504 (1.680s) best_effort_pts=21504 (1.680s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=42 (1.680s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=42 (1.680s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=42 (1.680s) dts=42 (1.680s) duration=0 (0.000s) size=657 flags=0
+[MUX IN] packet stream=0 pts=21504 (1.680s) dts=21504 (1.680s) duration=0 (0.000s) size=657 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=22016 (1.720s) dts=22016 (1.720s) duration=512 (0.040s) size=372 flags=0
+[DECODE IN] packet stream=0 pts=22016 (1.720s) dts=22016 (1.720s) duration=512 (0.040s) size=372 flags=0
+[DECODE OUT] frame pts=22016 (1.720s) best_effort_pts=22016 (1.720s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=22016 (1.720s) best_effort_pts=22016 (1.720s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=43 (1.720s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=43 (1.720s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=43 (1.720s) dts=43 (1.720s) duration=0 (0.000s) size=566 flags=0
+[MUX IN] packet stream=0 pts=22016 (1.720s) dts=22016 (1.720s) duration=0 (0.000s) size=566 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=22528 (1.760s) dts=22528 (1.760s) duration=512 (0.040s) size=366 flags=0
+[DECODE IN] packet stream=0 pts=22528 (1.760s) dts=22528 (1.760s) duration=512 (0.040s) size=366 flags=0
+[DECODE OUT] frame pts=22528 (1.760s) best_effort_pts=22528 (1.760s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=22528 (1.760s) best_effort_pts=22528 (1.760s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=44 (1.760s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=44 (1.760s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=44 (1.760s) dts=44 (1.760s) duration=0 (0.000s) size=561 flags=0
+[MUX IN] packet stream=0 pts=22528 (1.760s) dts=22528 (1.760s) duration=0 (0.000s) size=561 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=23040 (1.800s) dts=23040 (1.800s) duration=512 (0.040s) size=389 flags=0
+[DECODE IN] packet stream=0 pts=23040 (1.800s) dts=23040 (1.800s) duration=512 (0.040s) size=389 flags=0
+[DECODE OUT] frame pts=23040 (1.800s) best_effort_pts=23040 (1.800s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=23040 (1.800s) best_effort_pts=23040 (1.800s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=45 (1.800s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=45 (1.800s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=45 (1.800s) dts=45 (1.800s) duration=0 (0.000s) size=617 flags=0
+[MUX IN] packet stream=0 pts=23040 (1.800s) dts=23040 (1.800s) duration=0 (0.000s) size=617 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=23552 (1.840s) dts=23552 (1.840s) duration=512 (0.040s) size=381 flags=0
+[DECODE IN] packet stream=0 pts=23552 (1.840s) dts=23552 (1.840s) duration=512 (0.040s) size=381 flags=0
+[DECODE OUT] frame pts=23552 (1.840s) best_effort_pts=23552 (1.840s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=23552 (1.840s) best_effort_pts=23552 (1.840s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=46 (1.840s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=46 (1.840s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=46 (1.840s) dts=46 (1.840s) duration=0 (0.000s) size=615 flags=0
+[MUX IN] packet stream=0 pts=23552 (1.840s) dts=23552 (1.840s) duration=0 (0.000s) size=615 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=24064 (1.880s) dts=24064 (1.880s) duration=512 (0.040s) size=367 flags=0
+[DECODE IN] packet stream=0 pts=24064 (1.880s) dts=24064 (1.880s) duration=512 (0.040s) size=367 flags=0
+[DECODE OUT] frame pts=24064 (1.880s) best_effort_pts=24064 (1.880s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=24064 (1.880s) best_effort_pts=24064 (1.880s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=47 (1.880s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=47 (1.880s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=47 (1.880s) dts=47 (1.880s) duration=0 (0.000s) size=567 flags=0
+[MUX IN] packet stream=0 pts=24064 (1.880s) dts=24064 (1.880s) duration=0 (0.000s) size=567 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=24576 (1.920s) dts=24576 (1.920s) duration=512 (0.040s) size=7293 flags=1
+[DECODE IN] packet stream=0 pts=24576 (1.920s) dts=24576 (1.920s) duration=512 (0.040s) size=7293 flags=1
+[DECODE OUT] frame pts=24576 (1.920s) best_effort_pts=24576 (1.920s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=24576 (1.920s) best_effort_pts=24576 (1.920s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=48 (1.920s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=48 (1.920s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=48 (1.920s) dts=48 (1.920s) duration=0 (0.000s) size=9981 flags=1
+[MUX IN] packet stream=0 pts=24576 (1.920s) dts=24576 (1.920s) duration=0 (0.000s) size=9981 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=25088 (1.960s) dts=25088 (1.960s) duration=512 (0.040s) size=335 flags=0
+[DECODE IN] packet stream=0 pts=25088 (1.960s) dts=25088 (1.960s) duration=512 (0.040s) size=335 flags=0
+[DECODE OUT] frame pts=25088 (1.960s) best_effort_pts=25088 (1.960s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=25088 (1.960s) best_effort_pts=25088 (1.960s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=49 (1.960s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=49 (1.960s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=49 (1.960s) dts=49 (1.960s) duration=0 (0.000s) size=490 flags=0
+[MUX IN] packet stream=0 pts=25088 (1.960s) dts=25088 (1.960s) duration=0 (0.000s) size=490 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=25600 (2.000s) dts=25600 (2.000s) duration=512 (0.040s) size=1258 flags=0
+[DECODE IN] packet stream=0 pts=25600 (2.000s) dts=25600 (2.000s) duration=512 (0.040s) size=1258 flags=0
+[DECODE OUT] frame pts=25600 (2.000s) best_effort_pts=25600 (2.000s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=25600 (2.000s) best_effort_pts=25600 (2.000s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=50 (2.000s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=50 (2.000s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=50 (2.000s) dts=50 (2.000s) duration=0 (0.000s) size=1946 flags=0
+[MUX IN] packet stream=0 pts=25600 (2.000s) dts=25600 (2.000s) duration=0 (0.000s) size=1946 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=26112 (2.040s) dts=26112 (2.040s) duration=512 (0.040s) size=378 flags=0
+[DECODE IN] packet stream=0 pts=26112 (2.040s) dts=26112 (2.040s) duration=512 (0.040s) size=378 flags=0
+[DECODE OUT] frame pts=26112 (2.040s) best_effort_pts=26112 (2.040s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=26112 (2.040s) best_effort_pts=26112 (2.040s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=51 (2.040s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=51 (2.040s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=51 (2.040s) dts=51 (2.040s) duration=0 (0.000s) size=586 flags=0
+[MUX IN] packet stream=0 pts=26112 (2.040s) dts=26112 (2.040s) duration=0 (0.000s) size=586 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=26624 (2.080s) dts=26624 (2.080s) duration=512 (0.040s) size=405 flags=0
+[DECODE IN] packet stream=0 pts=26624 (2.080s) dts=26624 (2.080s) duration=512 (0.040s) size=405 flags=0
+[DECODE OUT] frame pts=26624 (2.080s) best_effort_pts=26624 (2.080s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=26624 (2.080s) best_effort_pts=26624 (2.080s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=52 (2.080s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=52 (2.080s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=52 (2.080s) dts=52 (2.080s) duration=0 (0.000s) size=678 flags=0
+[MUX IN] packet stream=0 pts=26624 (2.080s) dts=26624 (2.080s) duration=0 (0.000s) size=678 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=27136 (2.120s) dts=27136 (2.120s) duration=512 (0.040s) size=389 flags=0
+[DECODE IN] packet stream=0 pts=27136 (2.120s) dts=27136 (2.120s) duration=512 (0.040s) size=389 flags=0
+[DECODE OUT] frame pts=27136 (2.120s) best_effort_pts=27136 (2.120s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=27136 (2.120s) best_effort_pts=27136 (2.120s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=53 (2.120s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=53 (2.120s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=53 (2.120s) dts=53 (2.120s) duration=0 (0.000s) size=631 flags=0
+[MUX IN] packet stream=0 pts=27136 (2.120s) dts=27136 (2.120s) duration=0 (0.000s) size=631 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=27648 (2.160s) dts=27648 (2.160s) duration=512 (0.040s) size=393 flags=0
+[DECODE IN] packet stream=0 pts=27648 (2.160s) dts=27648 (2.160s) duration=512 (0.040s) size=393 flags=0
+[DECODE OUT] frame pts=27648 (2.160s) best_effort_pts=27648 (2.160s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=27648 (2.160s) best_effort_pts=27648 (2.160s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=54 (2.160s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=54 (2.160s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=54 (2.160s) dts=54 (2.160s) duration=0 (0.000s) size=577 flags=0
+[MUX IN] packet stream=0 pts=27648 (2.160s) dts=27648 (2.160s) duration=0 (0.000s) size=577 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=28160 (2.200s) dts=28160 (2.200s) duration=512 (0.040s) size=389 flags=0
+[DECODE IN] packet stream=0 pts=28160 (2.200s) dts=28160 (2.200s) duration=512 (0.040s) size=389 flags=0
+[DECODE OUT] frame pts=28160 (2.200s) best_effort_pts=28160 (2.200s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=28160 (2.200s) best_effort_pts=28160 (2.200s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=55 (2.200s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=55 (2.200s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=55 (2.200s) dts=55 (2.200s) duration=0 (0.000s) size=607 flags=0
+[MUX IN] packet stream=0 pts=28160 (2.200s) dts=28160 (2.200s) duration=0 (0.000s) size=607 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=28672 (2.240s) dts=28672 (2.240s) duration=512 (0.040s) size=411 flags=0
+[DECODE IN] packet stream=0 pts=28672 (2.240s) dts=28672 (2.240s) duration=512 (0.040s) size=411 flags=0
+[DECODE OUT] frame pts=28672 (2.240s) best_effort_pts=28672 (2.240s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=28672 (2.240s) best_effort_pts=28672 (2.240s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=56 (2.240s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=56 (2.240s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=56 (2.240s) dts=56 (2.240s) duration=0 (0.000s) size=696 flags=0
+[MUX IN] packet stream=0 pts=28672 (2.240s) dts=28672 (2.240s) duration=0 (0.000s) size=696 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=29184 (2.280s) dts=29184 (2.280s) duration=512 (0.040s) size=400 flags=0
+[DECODE IN] packet stream=0 pts=29184 (2.280s) dts=29184 (2.280s) duration=512 (0.040s) size=400 flags=0
+[DECODE OUT] frame pts=29184 (2.280s) best_effort_pts=29184 (2.280s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=29184 (2.280s) best_effort_pts=29184 (2.280s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=57 (2.280s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=57 (2.280s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=57 (2.280s) dts=57 (2.280s) duration=0 (0.000s) size=687 flags=0
+[MUX IN] packet stream=0 pts=29184 (2.280s) dts=29184 (2.280s) duration=0 (0.000s) size=687 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=29696 (2.320s) dts=29696 (2.320s) duration=512 (0.040s) size=425 flags=0
+[DECODE IN] packet stream=0 pts=29696 (2.320s) dts=29696 (2.320s) duration=512 (0.040s) size=425 flags=0
+[DECODE OUT] frame pts=29696 (2.320s) best_effort_pts=29696 (2.320s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=29696 (2.320s) best_effort_pts=29696 (2.320s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=58 (2.320s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=58 (2.320s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=58 (2.320s) dts=58 (2.320s) duration=0 (0.000s) size=735 flags=0
+[MUX IN] packet stream=0 pts=29696 (2.320s) dts=29696 (2.320s) duration=0 (0.000s) size=735 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=30208 (2.360s) dts=30208 (2.360s) duration=512 (0.040s) size=480 flags=0
+[DECODE IN] packet stream=0 pts=30208 (2.360s) dts=30208 (2.360s) duration=512 (0.040s) size=480 flags=0
+[DECODE OUT] frame pts=30208 (2.360s) best_effort_pts=30208 (2.360s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=30208 (2.360s) best_effort_pts=30208 (2.360s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=59 (2.360s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=59 (2.360s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=59 (2.360s) dts=59 (2.360s) duration=0 (0.000s) size=776 flags=0
+[MUX IN] packet stream=0 pts=30208 (2.360s) dts=30208 (2.360s) duration=0 (0.000s) size=776 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=30720 (2.400s) dts=30720 (2.400s) duration=512 (0.040s) size=7900 flags=1
+[DECODE IN] packet stream=0 pts=30720 (2.400s) dts=30720 (2.400s) duration=512 (0.040s) size=7900 flags=1
+[DECODE OUT] frame pts=30720 (2.400s) best_effort_pts=30720 (2.400s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=30720 (2.400s) best_effort_pts=30720 (2.400s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=60 (2.400s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=60 (2.400s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=60 (2.400s) dts=60 (2.400s) duration=0 (0.000s) size=10785 flags=1
+[MUX IN] packet stream=0 pts=30720 (2.400s) dts=30720 (2.400s) duration=0 (0.000s) size=10785 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=31232 (2.440s) dts=31232 (2.440s) duration=512 (0.040s) size=344 flags=0
+[DECODE IN] packet stream=0 pts=31232 (2.440s) dts=31232 (2.440s) duration=512 (0.040s) size=344 flags=0
+[DECODE OUT] frame pts=31232 (2.440s) best_effort_pts=31232 (2.440s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=31232 (2.440s) best_effort_pts=31232 (2.440s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=61 (2.440s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=61 (2.440s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=61 (2.440s) dts=61 (2.440s) duration=0 (0.000s) size=526 flags=0
+[MUX IN] packet stream=0 pts=31232 (2.440s) dts=31232 (2.440s) duration=0 (0.000s) size=526 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=31744 (2.480s) dts=31744 (2.480s) duration=512 (0.040s) size=458 flags=0
+[DECODE IN] packet stream=0 pts=31744 (2.480s) dts=31744 (2.480s) duration=512 (0.040s) size=458 flags=0
+[DECODE OUT] frame pts=31744 (2.480s) best_effort_pts=31744 (2.480s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=31744 (2.480s) best_effort_pts=31744 (2.480s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=62 (2.480s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=62 (2.480s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=62 (2.480s) dts=62 (2.480s) duration=0 (0.000s) size=685 flags=0
+[MUX IN] packet stream=0 pts=31744 (2.480s) dts=31744 (2.480s) duration=0 (0.000s) size=685 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=32256 (2.520s) dts=32256 (2.520s) duration=512 (0.040s) size=451 flags=0
+[DECODE IN] packet stream=0 pts=32256 (2.520s) dts=32256 (2.520s) duration=512 (0.040s) size=451 flags=0
+[DECODE OUT] frame pts=32256 (2.520s) best_effort_pts=32256 (2.520s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=32256 (2.520s) best_effort_pts=32256 (2.520s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=63 (2.520s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=63 (2.520s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=63 (2.520s) dts=63 (2.520s) duration=0 (0.000s) size=727 flags=0
+[MUX IN] packet stream=0 pts=32256 (2.520s) dts=32256 (2.520s) duration=0 (0.000s) size=727 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=32768 (2.560s) dts=32768 (2.560s) duration=512 (0.040s) size=443 flags=0
+[DECODE IN] packet stream=0 pts=32768 (2.560s) dts=32768 (2.560s) duration=512 (0.040s) size=443 flags=0
+[DECODE OUT] frame pts=32768 (2.560s) best_effort_pts=32768 (2.560s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=32768 (2.560s) best_effort_pts=32768 (2.560s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=64 (2.560s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=64 (2.560s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=64 (2.560s) dts=64 (2.560s) duration=0 (0.000s) size=697 flags=0
+[MUX IN] packet stream=0 pts=32768 (2.560s) dts=32768 (2.560s) duration=0 (0.000s) size=697 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=33280 (2.600s) dts=33280 (2.600s) duration=512 (0.040s) size=424 flags=0
+[DECODE IN] packet stream=0 pts=33280 (2.600s) dts=33280 (2.600s) duration=512 (0.040s) size=424 flags=0
+[DECODE OUT] frame pts=33280 (2.600s) best_effort_pts=33280 (2.600s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=33280 (2.600s) best_effort_pts=33280 (2.600s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=65 (2.600s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=65 (2.600s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=65 (2.600s) dts=65 (2.600s) duration=0 (0.000s) size=662 flags=0
+[MUX IN] packet stream=0 pts=33280 (2.600s) dts=33280 (2.600s) duration=0 (0.000s) size=662 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=33792 (2.640s) dts=33792 (2.640s) duration=512 (0.040s) size=460 flags=0
+[DECODE IN] packet stream=0 pts=33792 (2.640s) dts=33792 (2.640s) duration=512 (0.040s) size=460 flags=0
+[DECODE OUT] frame pts=33792 (2.640s) best_effort_pts=33792 (2.640s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=33792 (2.640s) best_effort_pts=33792 (2.640s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=66 (2.640s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=66 (2.640s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=66 (2.640s) dts=66 (2.640s) duration=0 (0.000s) size=709 flags=0
+[MUX IN] packet stream=0 pts=33792 (2.640s) dts=33792 (2.640s) duration=0 (0.000s) size=709 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=34304 (2.680s) dts=34304 (2.680s) duration=512 (0.040s) size=465 flags=0
+[DECODE IN] packet stream=0 pts=34304 (2.680s) dts=34304 (2.680s) duration=512 (0.040s) size=465 flags=0
+[DECODE OUT] frame pts=34304 (2.680s) best_effort_pts=34304 (2.680s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=34304 (2.680s) best_effort_pts=34304 (2.680s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=67 (2.680s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=67 (2.680s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=67 (2.680s) dts=67 (2.680s) duration=0 (0.000s) size=733 flags=0
+[MUX IN] packet stream=0 pts=34304 (2.680s) dts=34304 (2.680s) duration=0 (0.000s) size=733 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=34816 (2.720s) dts=34816 (2.720s) duration=512 (0.040s) size=470 flags=0
+[DECODE IN] packet stream=0 pts=34816 (2.720s) dts=34816 (2.720s) duration=512 (0.040s) size=470 flags=0
+[DECODE OUT] frame pts=34816 (2.720s) best_effort_pts=34816 (2.720s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=34816 (2.720s) best_effort_pts=34816 (2.720s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=68 (2.720s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=68 (2.720s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=68 (2.720s) dts=68 (2.720s) duration=0 (0.000s) size=739 flags=0
+[MUX IN] packet stream=0 pts=34816 (2.720s) dts=34816 (2.720s) duration=0 (0.000s) size=739 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=35328 (2.760s) dts=35328 (2.760s) duration=512 (0.040s) size=447 flags=0
+[DECODE IN] packet stream=0 pts=35328 (2.760s) dts=35328 (2.760s) duration=512 (0.040s) size=447 flags=0
+[DECODE OUT] frame pts=35328 (2.760s) best_effort_pts=35328 (2.760s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=35328 (2.760s) best_effort_pts=35328 (2.760s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=69 (2.760s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=69 (2.760s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=69 (2.760s) dts=69 (2.760s) duration=0 (0.000s) size=753 flags=0
+[MUX IN] packet stream=0 pts=35328 (2.760s) dts=35328 (2.760s) duration=0 (0.000s) size=753 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=35840 (2.800s) dts=35840 (2.800s) duration=512 (0.040s) size=469 flags=0
+[DECODE IN] packet stream=0 pts=35840 (2.800s) dts=35840 (2.800s) duration=512 (0.040s) size=469 flags=0
+[DECODE OUT] frame pts=35840 (2.800s) best_effort_pts=35840 (2.800s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=35840 (2.800s) best_effort_pts=35840 (2.800s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=70 (2.800s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=70 (2.800s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=70 (2.800s) dts=70 (2.800s) duration=0 (0.000s) size=733 flags=0
+[MUX IN] packet stream=0 pts=35840 (2.800s) dts=35840 (2.800s) duration=0 (0.000s) size=733 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=36352 (2.840s) dts=36352 (2.840s) duration=512 (0.040s) size=475 flags=0
+[DECODE IN] packet stream=0 pts=36352 (2.840s) dts=36352 (2.840s) duration=512 (0.040s) size=475 flags=0
+[DECODE OUT] frame pts=36352 (2.840s) best_effort_pts=36352 (2.840s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=36352 (2.840s) best_effort_pts=36352 (2.840s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=71 (2.840s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=71 (2.840s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=71 (2.840s) dts=71 (2.840s) duration=0 (0.000s) size=796 flags=0
+[MUX IN] packet stream=0 pts=36352 (2.840s) dts=36352 (2.840s) duration=0 (0.000s) size=796 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=36864 (2.880s) dts=36864 (2.880s) duration=512 (0.040s) size=7956 flags=1
+[DECODE IN] packet stream=0 pts=36864 (2.880s) dts=36864 (2.880s) duration=512 (0.040s) size=7956 flags=1
+[DECODE OUT] frame pts=36864 (2.880s) best_effort_pts=36864 (2.880s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS IN] frame pts=36864 (2.880s) best_effort_pts=36864 (2.880s) size=320x240 format=yuv420p key_frame=1
+[PREPROCESS OUT] frame pts=72 (2.880s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=72 (2.880s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=72 (2.880s) dts=72 (2.880s) duration=0 (0.000s) size=10842 flags=1
+[MUX IN] packet stream=0 pts=36864 (2.880s) dts=36864 (2.880s) duration=0 (0.000s) size=10842 flags=1
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=37376 (2.920s) dts=37376 (2.920s) duration=512 (0.040s) size=379 flags=0
+[DECODE IN] packet stream=0 pts=37376 (2.920s) dts=37376 (2.920s) duration=512 (0.040s) size=379 flags=0
+[DECODE OUT] frame pts=37376 (2.920s) best_effort_pts=37376 (2.920s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=37376 (2.920s) best_effort_pts=37376 (2.920s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=73 (2.920s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=73 (2.920s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=73 (2.920s) dts=73 (2.920s) duration=0 (0.000s) size=557 flags=0
+[MUX IN] packet stream=0 pts=37376 (2.920s) dts=37376 (2.920s) duration=0 (0.000s) size=557 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] packet stream=0 pts=37888 (2.960s) dts=37888 (2.960s) duration=512 (0.040s) size=435 flags=0
+[DECODE IN] packet stream=0 pts=37888 (2.960s) dts=37888 (2.960s) duration=512 (0.040s) size=435 flags=0
+[DECODE OUT] frame pts=37888 (2.960s) best_effort_pts=37888 (2.960s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS IN] frame pts=37888 (2.960s) best_effort_pts=37888 (2.960s) size=320x240 format=yuv420p key_frame=0
+[PREPROCESS OUT] frame pts=74 (2.960s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE IN] frame pts=74 (2.960s) best_effort_pts=NOPTS size=320x240 format=yuv420p key_frame=0
+[ENCODE OUT] packet stream=0 pts=74 (2.960s) dts=74 (2.960s) duration=0 (0.000s) size=674 flags=0
+[MUX IN] packet stream=0 pts=37888 (2.960s) dts=37888 (2.960s) duration=0 (0.000s) size=674 flags=0
+[MUX OUT] wrote packet to container because: a preprocessed frame reached the encoder
+[DEMUX OUT] end of input container reached.
+
+========== FLUSH DECODER ==========
+
+========== FLUSH ENCODER ==========
+
+========== WRITE TRAILER ==========
+[MUX OUT] trailer written. Finished file: media/pipeline_output.mp4

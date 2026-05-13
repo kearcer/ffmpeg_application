@@ -50,6 +50,8 @@ FFmpeg 的底层 C API（`libavcodec` / `libavformat`）对于初学者来说门
 
 它不是去调用 `ffmpeg.exe`，而是直接调用 FFmpeg C API，把一个“视频转码”的完整步骤拆开打印出来，适合学习：
 
+- 时序图文档见 `docs/pipeline_sequence_diagram.md`
+
 1. **解封装（Demux）**
   - 输入：容器文件，比如 `input.mp4`
   - 输出：视频压缩包 `AVPacket`

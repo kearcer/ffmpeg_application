@@ -18,21 +18,21 @@ namespace ffmpeg_demo {
 class VideoTranscodePipeline {
 public:
     static void PrintUsage();
-    void Run(const std::filesystem::path& inputPath, const std::filesystem::path& outputPath);
+    void Run(const std::filesystem::path &inputPath, const std::filesystem::path &outputPath);
 
 private:
     void ProcessPackets();
     void DrainDecodedFrames();
     void DrainEncodedPackets(std::string_view reason);
 
-    PipelineLogger logger_{};
-    std::unique_ptr<Demuxer> demuxer_{};
-    std::unique_ptr<Decoder> decoder_{};
-    std::unique_ptr<Encoder> encoder_{};
-    std::unique_ptr<FramePreprocessor> preprocessor_{};
-    std::unique_ptr<Muxer> muxer_{};
+    PipelineLogger mLogger{};
+    std::unique_ptr<Demuxer> mDemuxerPtr{};
+    std::unique_ptr<Decoder> mDecoderPtr{};
+    std::unique_ptr<Encoder> mEncoderPtr{};
+    std::unique_ptr<FramePreprocessor> mPreprocessorPtr{};
+    std::unique_ptr<Muxer> mMuxerPtr{};
 };
 
-}  // namespace ffmpeg_demo
+} // namespace ffmpeg_demo
 
-#endif  // _PIPELINE_VIDEO_TRANSCODE_PIPELINE_H_
+#endif // _PIPELINE_VIDEO_TRANSCODE_PIPELINE_H_

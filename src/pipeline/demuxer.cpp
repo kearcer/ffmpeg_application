@@ -4,98 +4,85 @@
 
 namespace ffmpeg_demo {
 
-Demuxer::Demuxer(std::filesystem::path inputPath, const PipelineLogger& logger)
-    : inputPath_(std::move(inputPath)),
-      logger_(logger),
-      currentPacket_(MakePacket())
-{
+Demuxer::Demuxer(std::filesystem::path inputPath, const PipelineLogger &logger)
+    : mInputPath(std::move(inputPath)), mLogger(logger), mCurrentPacketPtr(MakePacket()) {}
+
+void Demuxer::Open() {
+    mInputPathUTF8 = ConvertWideToUTF8(mInputPath.wstring());
+
+    mLogger.LogMessage("DEMUX", "IN", "source container file: " + mInputPathUTF8);
+
+    AVFormatContext *rawContext = nullptr;
+    ThrowIfError(avformat_open_input(&rawContext, mInputPathUTF8.c_str(), nullptr, nullptr), "avformat_open_input");
+    mFormatContextPtr.reset(rawContext);
+    ThrowIfError(avformat_find_stream_info(mFormatContextPtr.get(), nullptr), "avformat_find_stream_info");
+
+    mVideoStreamIndex = av_find_best_stream(mFormatContextPtr.get(), AVMEDIA_TYPE_VIDEO, -1, -1, nullptr, 0);
+    ThrowIfError(mVideoStreamIndex, "av_find_best_stream");
 }
 
-void Demuxer::Open()
-{
-    inputPathUtf8_ = WideToUtf8(inputPath_.wstring());
-
-    logger_.LogMessage("DEMUX", "IN", "source container file: " + inputPathUtf8_);
-
-    AVFormatContext* rawContext = nullptr;
-    ThrowIfError(avformat_open_input(&rawContext, inputPathUtf8_.c_str(), nullptr, nullptr), "avformat_open_input");
-    formatContext_.reset(rawContext);
-    ThrowIfError(avformat_find_stream_info(formatContext_.get(), nullptr), "avformat_find_stream_info");
-
-    videoStreamIndex_ = av_find_best_stream(formatContext_.get(), AVMEDIA_TYPE_VIDEO, -1, -1, nullptr, 0);
-    ThrowIfError(videoStreamIndex_, "av_find_best_stream");
-}
-
-bool Demuxer::ReadNextVideoPacket()
-{
+bool Demuxer::ReadNextVideoPacket() {
     while (true) {
-        const int readResult = av_read_frame(formatContext_.get(), currentPacket_.get());
+        const int32_t readResult = av_read_frame(mFormatContextPtr.get(), mCurrentPacketPtr.get());
         if (readResult == AVERROR_EOF) {
             return false;
         }
         ThrowIfError(readResult, "av_read_frame");
 
-        if (currentPacket_->stream_index != videoStreamIndex_) {
-            if (!announcedNonVideoSkip_) {
-                logger_.LogMessage("DEMUX", "OUT", "non-video streams exist and will be skipped in this learning demo.");
-                announcedNonVideoSkip_ = true;
+        if (mCurrentPacketPtr->stream_index != mVideoStreamIndex) {
+            if (!mHasLoggedNonVideoSkip) {
+                mLogger.LogMessage("DEMUX", "OUT",
+                                   "non-video streams exist and will be skipped in this learning demo.");
+                mHasLoggedNonVideoSkip = true;
             }
-            av_packet_unref(currentPacket_.get());
+            av_packet_unref(mCurrentPacketPtr.get());
             continue;
         }
 
-        logger_.LogPacket("DEMUX", "OUT", *currentPacket_, VideoTimeBase());
+        mLogger.LogPacket("DEMUX", "OUT", *mCurrentPacketPtr, GetVideoTimeBase());
         return true;
     }
 }
 
-void Demuxer::ReleaseCurrentPacket()
-{
-    av_packet_unref(currentPacket_.get());
+void Demuxer::ReleaseCurrentPacket() {
+    av_packet_unref(mCurrentPacketPtr.get());
 }
 
-const AVPacket& Demuxer::CurrentPacket() const
-{
-    return *currentPacket_;
+const AVPacket &Demuxer::GetCurrentPacket() const {
+    return *mCurrentPacketPtr;
 }
 
-const AVFormatContext& Demuxer::FormatContext() const
-{
-    return *formatContext_;
+const AVFormatContext &Demuxer::GetFormatContext() const {
+    return *mFormatContextPtr;
 }
 
-const AVStream& Demuxer::VideoStream() const
-{
-    return *formatContext_->streams[videoStreamIndex_];
+const AVStream &Demuxer::GetVideoStream() const {
+    return *mFormatContextPtr->streams[mVideoStreamIndex];
 }
 
-const AVCodecParameters& Demuxer::VideoCodecParameters() const
-{
-    return *VideoStream().codecpar;
+const AVCodecParameters &Demuxer::GetVideoCodecParameters() const {
+    return *GetVideoStream().codecpar;
 }
 
-AVRational Demuxer::VideoTimeBase() const
-{
-    return VideoStream().time_base;
+AVRational Demuxer::GetVideoTimeBase() const {
+    return GetVideoStream().time_base;
 }
 
-AVRational Demuxer::GuessFrameRate() const
-{
-    AVRational frameRate = av_guess_frame_rate(formatContext_.get(), formatContext_->streams[videoStreamIndex_], nullptr);
+AVRational Demuxer::GuessFrameRate() const {
+    AVRational frameRate =
+        av_guess_frame_rate(mFormatContextPtr.get(), mFormatContextPtr->streams[mVideoStreamIndex], nullptr);
     if (frameRate.num <= 0 || frameRate.den <= 0) {
         frameRate = AVRational{25, 1};
     }
     return frameRate;
 }
 
-int Demuxer::VideoStreamIndex() const
-{
-    return videoStreamIndex_;
+int32_t Demuxer::GetVideoStreamIndex() const {
+    return mVideoStreamIndex;
 }
 
-const std::string& Demuxer::InputPathUtf8() const
-{
-    return inputPathUtf8_;
+const std::string &Demuxer::GetInputPathUTF8() const {
+    return mInputPathUTF8;
 }
 
-}  // namespace ffmpeg_demo
+} // namespace ffmpeg_demo

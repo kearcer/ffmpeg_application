@@ -19,37 +19,37 @@ extern "C" {
 
 namespace ffmpeg_demo {
 
-void EnableUtf8Console();
-std::string WideToUtf8(const std::wstring& value);
-std::string FormatFfmpegError(int errorCode);
-void ThrowIfError(int errorCode, std::string_view action);
-std::string PixelFormatName(AVPixelFormat pixelFormat);
-std::string CodecName(AVCodecID codecId);
-std::string TimestampToString(int64_t value, AVRational timeBase);
-int MakeEven(int value);
+void EnableUTF8Console();
+std::string ConvertWideToUTF8(const std::wstring &value);
+std::string FormatFFmpegError(int32_t errorCode);
+void ThrowIfError(int32_t errorCode, std::string_view action);
+std::string GetPixelFormatName(AVPixelFormat pixelFormat);
+std::string GetCodecName(AVCodecID codecId);
+std::string ConvertTimestampToString(int64_t value, AVRational timeBase);
+int32_t MakeEven(int32_t value);
 
 struct InputFormatContextDeleter {
-    void operator()(AVFormatContext* context) const;
+    void operator()(AVFormatContext *context) const;
 };
 
 struct OutputFormatContextDeleter {
-    void operator()(AVFormatContext* context) const;
+    void operator()(AVFormatContext *context) const;
 };
 
 struct CodecContextDeleter {
-    void operator()(AVCodecContext* context) const;
+    void operator()(AVCodecContext *context) const;
 };
 
 struct FrameDeleter {
-    void operator()(AVFrame* frame) const;
+    void operator()(AVFrame *frame) const;
 };
 
 struct PacketDeleter {
-    void operator()(AVPacket* packet) const;
+    void operator()(AVPacket *packet) const;
 };
 
 struct SwsContextDeleter {
-    void operator()(SwsContext* context) const;
+    void operator()(SwsContext *context) const;
 };
 
 using InputFormatContextPtr = std::unique_ptr<AVFormatContext, InputFormatContextDeleter>;
@@ -62,6 +62,6 @@ using SwsContextPtr = std::unique_ptr<SwsContext, SwsContextDeleter>;
 AVFramePtr MakeFrame();
 AVPacketPtr MakePacket();
 
-}  // namespace ffmpeg_demo
+} // namespace ffmpeg_demo
 
-#endif  // _PIPELINE_FFMPEG_HELPERS_H_
+#endif // _PIPELINE_FFMPEG_HELPERS_H_
